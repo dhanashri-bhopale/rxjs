@@ -1,0 +1,39 @@
+<div class="container">
+  <div class="row">
+    <div class="col-md-4 mb-3">
+      <h4 class="p-2 bg-danger text-white text-center">Games</h4>
+      <ul class="list-group">
+        <li class="list-group-item" *ngFor="let str of str">
+          {{ str }}
+        </li>
+      </ul>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <h4 class="p-2 bg-danger text-white text-center">Games</h4>
+      <ul class="list-group">
+        <li class="list-group-item" *ngFor="let str of strString">
+          {{ str }}
+        </li>
+      </ul>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <h4 class="p-2 bg-danger text-white text-center">Games in UpperCase</h4>
+      <ul class="list-group">
+        <li class="list-group-item" *ngFor="let str of strUpper">
+          {{ str }}
+        </li>
+      </ul>
+    </div>
+
+    <div class="col-md-4 mb-3">
+      <h4 class="p-2 bg-danger text-white text-center">Games in LowerCase</h4>
+      <ul class="list-group">
+        <li class="list-group-item" *ngFor="let str of strlower">
+          {{ str }}
+        </li>
+      </ul>
+    </div>
+  </div>
+</div>
